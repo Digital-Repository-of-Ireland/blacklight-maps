@@ -20,8 +20,8 @@ Gem::Specification.new do |s|
   s.executables   = s.files.grep(%r{^exe/}) { |f| File.basename(f) }
   s.require_paths = ['lib']
 
-  s.add_dependency 'blacklight', '>= 7.35.0', '< 8'
-  s.add_dependency 'rails', '>= 7.1'
+  s.add_dependency 'blacklight', '> 7', '< 9'
+  s.add_dependency 'rails', '~> 8'
 
   s.add_development_dependency 'capybara'
   s.add_development_dependency 'engine_cart', '~> 2.6'

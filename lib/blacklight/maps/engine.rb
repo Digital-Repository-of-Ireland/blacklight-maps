@@ -6,7 +6,7 @@ module Blacklight
   module Maps
     class Engine < Rails::Engine
       # Set some default configurations
-      initializer 'blacklight-maps.default_config' do |_app|
+      Blacklight::Configuration.default_configuration do
         Blacklight::Configuration.default_values[:view].maps.geojson_field = 'geojson_ssim'
         Blacklight::Configuration.default_values[:view].maps.placename_property = 'placename'
         Blacklight::Configuration.default_values[:view].maps.coordinates_field = 'coordinates_srpt'
